@@ -1,0 +1,12 @@
+Kimberling { N: 100000, lastTerm: 128470, longestNegative: 2, longestPositive: 2 }
+PASS 12 94906249
+PASS 14 94906249
+PASS 21 94906249
+PASS 22 94906249
+PASS 23 94906249
+PASS 31 94906249
+PASS 32 94906249
+Retry (modular zero only) 41 94906249 { n: 2950, k: 8045 }
+PASS 41 94906247
+PASS 42 94906249
+Shallit #9: nonzero for every shift, orders 1 to 4096

@@ -1,0 +1,59 @@
+{
+  "arithmetic": "exact integers",
+  "finite_cases": [
+    {
+      "n": 4,
+      "triple": [
+        106768,
+        2552,
+        80
+      ],
+      "gap": 2028736
+    },
+    {
+      "n": 5,
+      "triple": [
+        46769362,
+        573580,
+        14140
+      ],
+      "gap": 332324762280
+    },
+    {
+      "n": 6,
+      "triple": [
+        83322125032,
+        422197785,
+        7296260
+      ],
+      "gap": 429688918327074095
+    },
+    {
+      "n": 7,
+      "triple": [
+        622780374157748,
+        1107683426668,
+        12531394036
+      ],
+      "gap": 6577343692743289276808704
+    },
+    {
+      "n": 8,
+      "triple": [
+        19402534075902636352,
+        10952427197029024,
+        77304446872128
+      ],
+      "gap": 1379946503149047448376703130004480
+    }
+  ],
+  "checks": {
+    "full_polynomial_vs_graph": "n=1..8",
+    "three_target_coefficients_vs_polynomial": "n=3..8",
+    "diagonal_exact_inequality": "n=4..100",
+    "explicit_region_t_max": 20,
+    "explicit_region_m_cap": 25,
+    "explicit_region_cases": 203,
+    "all_passed": true
+  }
+}

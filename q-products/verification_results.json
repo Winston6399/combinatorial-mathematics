@@ -1,0 +1,29 @@
+{
+  "independent_naive_product_checks": 247,
+  "exhaustive_witness_cases": 194907,
+  "exhaustive_range": "r=2..24; sorted 1<=a_i<=40; r does not divide any a_i; b=2+sum floor(a_i/r)",
+  "residue_case_counts": [
+    40565,
+    128484,
+    25858
+  ],
+  "large_parameter_exact_formula_checks": 10000,
+  "random_seed": 20261023,
+  "example": {
+    "a": [
+      23,
+      34,
+      45
+    ],
+    "r": 7,
+    "b": 15,
+    "degree": 197,
+    "index": 97,
+    "previous": 5028,
+    "current": 5027,
+    "drop": -1,
+    "case": 2
+  },
+  "all_passed": true,
+  "scope": "Proof covers all positive integer parameters; finite tests check implementations only."
+}

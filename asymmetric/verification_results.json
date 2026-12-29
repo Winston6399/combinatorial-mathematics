@@ -1,0 +1,91 @@
+{
+  "full_polynomial_and_explicit_graph_cross_checks": 120,
+  "all_sorted_positive_triples_max_parameter": 100,
+  "classification_cases_checked": 171700,
+  "penultimate_breaks": 87013,
+  "zero_gaps": 0,
+  "finite_boundary_certificates": [
+    {
+      "triple": [
+        2,
+        5,
+        5
+      ],
+      "gap": -306
+    },
+    {
+      "triple": [
+        2,
+        6,
+        6
+      ],
+      "gap": 1227
+    },
+    {
+      "triple": [
+        2,
+        6,
+        7
+      ],
+      "gap": -392
+    },
+    {
+      "triple": [
+        2,
+        7,
+        8
+      ],
+      "gap": 6607
+    },
+    {
+      "triple": [
+        3,
+        3,
+        3
+      ],
+      "gap": -169
+    },
+    {
+      "triple": [
+        3,
+        3,
+        4
+      ],
+      "gap": -111
+    },
+    {
+      "triple": [
+        3,
+        3,
+        5
+      ],
+      "gap": -378
+    },
+    {
+      "triple": [
+        3,
+        4,
+        4
+      ],
+      "gap": 378
+    },
+    {
+      "triple": [
+        3,
+        4,
+        5
+      ],
+      "gap": 982
+    },
+    {
+      "triple": [
+        3,
+        4,
+        6
+      ],
+      "gap": 641
+    }
+  ],
+  "all_passed": true,
+  "note": "Finite checks support implementation; the accompanying proof covers all parameters."
+}

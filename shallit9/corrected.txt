@@ -1,0 +1,15 @@
+PASS 12 94906249
+PASS 14 94906249
+Modular zero, retry 21 94906249 { n: 4661, i: 14506 }
+PASS 21 94906247
+PASS 22 94906249
+Modular zero, retry 23 94906249 { n: 4661, i: 14506 }
+PASS 23 94906247
+Modular zero, retry 31 94906249 { n: 2950, i: 16237 }
+PASS 31 94906247
+Modular zero, retry 32 94906249 { n: 6072, i: 4930 }
+PASS 32 94906247
+Modular zero, retry 41 94906249 { n: 5821, i: 10201 }
+PASS 41 94906247
+PASS 42 94906249
+All shifts verified through order 8192

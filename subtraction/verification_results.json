@@ -1,0 +1,52 @@
+{
+  "generic_rulesets_max_move_10": 1023,
+  "generic_pure_rulesets": 979,
+  "nontrivial_truncations": 199,
+  "independent_three_move_cases": 2295,
+  "pure_three_move_cases": 1391,
+  "small_period_cases": 316,
+  "examples_below_old_c_bound": [
+    {
+      "moves": [
+        2,
+        3,
+        7
+      ],
+      "period": 5
+    },
+    {
+      "moves": [
+        2,
+        3,
+        8
+      ],
+      "period": 5
+    },
+    {
+      "moves": [
+        2,
+        4,
+        9
+      ],
+      "period": 6
+    },
+    {
+      "moves": [
+        2,
+        5,
+        9
+      ],
+      "period": 7
+    },
+    {
+      "moves": [
+        2,
+        5,
+        12
+      ],
+      "period": 7
+    }
+  ],
+  "all_passed": true,
+  "scope": "Finite cross-checks; the truncation lemma and small-period theorem have independent proofs."
+}
